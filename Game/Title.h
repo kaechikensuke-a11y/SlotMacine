@@ -1,0 +1,15 @@
+#pragma once
+#include "sound/SoundSource.h"
+class Title : public IGameObject
+{
+public:
+	Title();
+	~Title();
+
+	void Render(RenderContext& rc);
+	void Update();
+
+	SpriteRender m_titleRender;
+	SoundSource* titleBGM;
+};
+
